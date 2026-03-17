@@ -1,6 +1,6 @@
 {
   "name": "react-native-draggable",
-  "version": "3.3.0",
+  "version": "v3.4.0-ln",
   "description": "draggable",
   "main": "index.js",
   "types": "index.d.ts",
